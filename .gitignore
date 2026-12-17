@@ -1,0 +1,6 @@
+# Host-specific verification output
+verified-versions.txt
+
+# Local logs and OS metadata
+*.log
+.DS_Store
